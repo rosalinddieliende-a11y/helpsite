@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Themen des Lebens | Lebensnah – Ratschläge aus dem Leben</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <style>
+        .topics-section {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Grid für die Sprechblasen-Reiter */
+        .bubbles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0 3rem;
+        }
+
+        /* Sprechblasen-Style */
+        .speech-bubble {
+            background: #ffffff;
+            border: 2px solid var(--primary);
+            border-radius: 20px 20px 20px 4px; /* Sprechblasen-Form */
+            padding: 1.2rem;
+            position: relative;
+            box-shadow: 0 4px 12px rgba(110, 80, 60, 0.06);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            text-decoration: none;
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .speech-bubble:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(158, 91, 86, 0.15);
+            background-color: #fcf8f7;
+        }
+
+        .bubble-tag {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 0.4rem;
+            letter-spacing: 0.5px;
+        }
+
+        .bubble-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-main);
+            line-height: 1.3;
+        }
+
+        .bubble-arrow {
+            align-self: flex-end;
+            margin-top: 0.8rem;
+            font-size: 1.2rem;
+            color: var(--primary);
+        }
+
+        /* Themen-Detailkarten (Frage & Lösung) */
+        .topic-detail-card {
+            background: #ffffff;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 15px rgba(110, 80, 60, 0.04);
+            text-align: left;
+            scroll-margin-top: 2rem;
+        }
+
+        .topic-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            border-bottom: 2px solid var(--bg-main);
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .topic-header h2 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin: 0;
+        }
+
+        .problem-box {
+            background-color: #fcf9f5;
+            border-left: 4px solid var(--text-muted);
+            padding: 1rem 1.2rem;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            color: var(--text-muted);
+        }
+
+        .solution-box {
+            background-color: #ffffff;
+        }
+
+        .solution-box h3 {
+            color: var(--primary);
+            font-size: 1.15rem;
+            margin-bottom: 0.6rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .solution-box p {
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .tips-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 1rem;
+        }
+
+        .tips-list li {
+            position: relative;
+            padding-left: 1.8rem;
+            margin-bottom: 0.6rem;
+            line-height: 1.5;
+        }
+
+        .tips-list li::before {
+            content: "🌱";
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+
+        <!-- Hauptinhalt -->
+        <div class="main-content">
+            <header>
+                <div class="header-container">
+                    <h1>Themen des Lebens</h1>
+                    
+                    <nav>
+                        <a href="index.html" class="nav-btn">Startseite</a>
+                        <a href="übermich.html" class="nav-btn">Über mich</a>
+                        <a href="themendeslebens.html" class="nav-btn nav-cta">Themen des Lebens</a>
+                        <a href="Kontakt.html" class="nav-btn">Hier erreichst du mich</a>
+                    </nav>
+
+                    <p>Erfahrungen, Impulse und verständnisvolle Ratschläge für Situationen, die uns alle betreffen. Wähle ein Thema oder stöbere durch die Beiträge.</p>
+                </div>
+            </header>
+
+            <main>
+                <section class="topics-section">
+                    
+                    <!-- 1. Sprechblasen-Reiter (Übersicht zum Anklicken) -->
+                    <div class="bubbles-grid">
+                        <a href="#thema-1" class="speech-bubble">
+                            <div>
+                                <span class="bubble-tag">Familie & Beziehungen</span>
+                                <div class="bubble-title">„Wie gehe ich mit Streitereien in der Familie um?“</div>
+                            </div>
+                            <span class="bubble-arrow">↓</span>
+                        </a>
+
+                        <a href="#thema-2" class="speech-bubble">
+                            <div>
+                                <span class="bubble-tag">Lebensumbrüche</span>
+                                <div class="bubble-title">„Wenn sich der Alltag plötzlich komplett verändert“</div>
+                            </div>
+                            <span class="bubble-arrow">↓</span>
+                        </a>
+
+                        <a href="#thema-3" class="speech-bubble">
+                            <div>
+                                <span class="bubble-tag">Stress & Alltag</span>
+                                <div class="bubble-title">„Ich fühle mich ständig überfordert und müde“</div>
+                            </div>
+                            <span class="bubble-arrow">↓</span>
+                        </a>
+                    </div>
+
+                    <!-- 2. Ausführliche Themen-Karten mit Lösungen -->
+
+                    <!-- THEMA 1 -->
+                    <article id="thema-1" class="topic-detail-card">
+                        <div class="topic-header">
+                            <h2>💬 Familie & Beziehungen</h2>
+                        </div>
+                        
+                        <div class="problem-box">
+                            <strong>Das Anliegen / Die Frage:</strong><br>
+                            „In meiner Familie kommt es oft wegen Kleinigkeiten zum Streit. Ich fühle mich unverstanden und weiß nicht, wie ich das Gespräch suchen soll, ohne dass es eskaliert.“
+                        </div>
+
+                        <div class="solution-box">
+                            <h3>💡 Gedanke & Lösungsansatz</h3>
+                            <p>
+                                Oft entstehen Konflikte nicht aus Bosheit, sondern aus Missverständnissen oder eigener Überlastung. Der wichtigste Schritt ist, aus der Abwehrhaltung herauszutreten und in Ich-Botschaften zu sprechen.
+                            </p>
+
+                            <h3>3 praktische Tipps für deinen Alltag:</h3>
+                            <ul class="tips-list">
+                                <li><strong>Tipp 1:</strong> Das Gespräch in einem ruhigen Moment suchen, nicht direkt im Streit.</li>
+                                <li><strong>Tipp 2:</strong> Die eigenen Gefühle beschreiben, statt dem anderen Vorwürfe zu machen.</li>
+                                <li><strong>Tipp 3:</strong> Bei Bedarf eine kleine Pause vereinbaren, wenn die Emotionen zu hoch kochen.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- THEMA 2 -->
+                    <article id="thema-2" class="topic-detail-card">
+                        <div class="topic-header">
+                            <h2>🌱 Lebensumbrüche & Orientierung</h2>
+                        </div>
+                        
+                        <div class="problem-box">
+                            <strong>Das Anliegen / Die Frage:</strong><br>
+                            „Ich stehe vor einer großen Veränderung und habe Angst, die falsche Entscheidung zu treffen.“
+                        </div>
+
+                        <div class="solution-box">
+                            <h3>💡 Gedanke & Lösungsansatz</h3>
+                            <p>
+                             Neue Wege machen fast immer Angst, weil das Gewohnte Sicherheit gibt. Es ist ganz normal, Zweifel zu haben.
+                            </p>
+
+                            <h3>3 praktische Tipps für deinen Alltag:</h3>
+                            <ul class="tips-list">
+                                <li><strong>Tipp 1:</strong> Schritt für Schritt vorgehen, statt das Gesamtziel auf einmal erreichen zu wollen.</li>
+                                <li><strong>Tipp 2:</strong> Pro- und Contra-Listen schreiben oder mit einer neutralen Person sprechen.</li>
+                                <li><strong>Tipp 3:</strong> Vertrauen in die eigene Lebenserfahrung stärken.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- THEMA 3 -->
+                    <article id="thema-3" class="topic-detail-card">
+                        <div class="topic-header">
+                            <h2>☀️ Stress & Alltagssorgen</h2>
+                        </div>
+                        
+                        <div class="problem-box">
+                            <strong>Das Anliegen / Die Frage:</strong><br>
+                            „Der Alltag wächst mir über den Kopf und ich finde keine Zeit mehr für mich selbst.“
+                        </div>
+
+                        <div class="solution-box">
+                            <h3>💡 Gedanke & Lösungsansatz</h3>
+                            <p>
+                                Wer immer nur für andere da ist, brennt irgendwann aus. Eigenfürsorge ist kein Egoismus, sondern die Voraussetzung, um überhaupt Kraft zu haben.
+                            </p>
+
+                            <h3>3 praktische Tipps für deinen Alltag:</h3>
+                            <ul class="tips-list">
+                                <li><strong>Tipp 1:</strong> Feste 15 Minuten am Tag nur für sich reservieren.</li>
+                                <li><strong>Tipp 2:</strong> Nein-Sagen ohne schlechtes Gewissen üben.</li>
+                                <li><strong>Tipp 3:</strong> Aufgaben abgeben oder priorisieren.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </section>
+            </main>
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Lebensnah – Ratschläge aus dem Leben</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- EmailJS SDK & Initialisierung -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          emailjs.init("DEIN_PUBLIC_KEY"); // Ersetzen durch deinen echten Public Key
+       })();
+    </script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="main-content">
+            <header>
+                <div class="header-container">
+                    <h1>Lebensnah – Kontakt</h1>
+                    <nav>
+                        <a href="index.html" class="nav-btn">Startseite</a>
+                        <a href="ueber-mich.html" class="nav-btn">Über mich</a>
+                        <a href="themendeslebens.html" class="nav-btn">Themen des Lebens</a>
+                        <a href="Kontakt.html" class="nav-btn nav-cta">Hier erreichst du mich</a>
+                        <a href="agb.html" class="nav-btn">AGB - Allgemeine Rechtsbestimmungen - <strong>WICHTIG!!!</strong></a>
+                    </nav>
+                </div>
+            </header>
+
+            <main>
+                <section class="contact-section">
+                    <h2>Schreib mir – ich bin für dich da</h2>
+                    <p class="contact-intro">
+                        Manchmal hilft es, sich die Dinge von der Seele zu schreiben. Egal, ob du eine konkrete Frage hast oder einfach einen Rat suchst: Schreib mir gerne eine Nachricht. Ich lese jede Mail persönlich und antworte dir so schnell wie möglich.
+                    </p>
+
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name oder Pseudonym *</label>
+                            <input type="text" id="name" name="name" placeholder="Wie darf ich dich nennen?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-Mail-Adresse *</label>
+                            <input type="email" id="email" name="email" placeholder="deine@adresse.at" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">Thema (optional)</label>
+                            <select id="category" name="category">
+                                <option value="">-- Bitte wählen --</option>
+                                <option value="familie">Familie & Beziehungen</option>
+                                <option value="lebenskrise">Lebensumbrüche & Orientierung</option>
+                                <option value="stress">Stress & Alltagssorgen</option>
+                                <option value="sonstiges">Sonstiges</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Deine Nachricht *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Erzähle mir, was dich bewegt..." required></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">
+                                Ich stimme zu, dass meine Angaben zur Kontaktaufnahme gespeichert werden. (Datenschutz)
+                            </label>
+                            
+                            <input type="checkbox" id="AGB" name="AGB" required>
+                            <label for="AGB">
+                                Ich habe verstanden, dass dies keine ärztliche oder psychologische Beratung ist, sondern reiner Erfahrungsaustausch auf eigene Verantwortung, und stimme den Nutzungsbedingungen zu.
+                            </label>
+                        </div>
+
+                        <p class="hint-text">
+                            *Möchtest du, dass deine Frage anonymisiert im Ratgeber beantwortet wird, damit auch andere davon profitieren? Gib mir dazu einfach einen kurzen Hinweis in deiner Nachricht.*
+                        </p>
+
+                        <button type="submit" class="submit-btn">Nachricht absenden</button>
+                    </form>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

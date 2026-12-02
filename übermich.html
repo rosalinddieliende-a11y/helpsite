@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Über mich | Lebensnah – Ratschläge aus dem Leben</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <style>
+        /* Spezifische Styling-Ergänzungen für die Über-mich-Seite */
+        .about-section {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+            align-items: center;
+            margin-top: 2rem;
+            text-align: left;
+        }
+
+        .profile-image-container {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+        }
+
+        .profile-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .about-content h2 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-content p {
+            margin-bottom: 1.2rem;
+            color: var(--text-main);
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+            text-align: left;
+        }
+
+        .value-card {
+            background: #ffffff;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary);
+            box-shadow: 0 4px 15px rgba(110, 80, 60, 0.04);
+        }
+
+        .value-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.15rem;
+        }
+
+        .value-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+
+        <!-- Hauptinhalt -->
+        <div class="main-content">
+            <header>
+                <div class="header-container">
+                    <h1>Über mich & meine Philosophie</h1>
+                    
+                    <nav>
+                        <a href="index.html" class="nav-btn">Startseite</a>
+                        <a href="übermich.html" class="nav-btn nav-cta">Über mich</a>
+                        <a href="themendeslebens.html" class="nav-btn">Themen des Lebens</a>
+                        <a href="Kontakt.html" class="nav-btn">Hier erreichst du mich</a>
+                        <a href="agb.html" class="nav-btn">AGB - Allgemeine Rechtsbestimmungen - <strong>WICHTIG!!!</strong>
+                    </nav>
+
+                    <p>Ein Blick hinter die Kulissen – wer ich bin, was mich antreibt und wie ich dich auf deinem Weg begleiten möchte.</p>
+                </div>
+            </header>
+
+            <main>
+                <section class="about-section">
+                    <div class="about-grid">
+                        <!-- Profilbild Platzhalter -->
+                        <div class="profile-image-container">
+                            <!-- Ersetze 'profilbild.jpg' durch den Dateinamen deines eigenen Bildes -->
+                            <img src="outro.png" alt="Portrait von [DEIN NAME]" class="profile-img">
+                        </div>
+
+                        <!-- Haupttext / Vorstellung -->
+                        <div class="about-content">
+                            <h2>Hallo, ich nenne mich hier auf dieser seite  Lebenskompass.</h2>
+                            <p>
+                                Herzlich willkommen auf meiner Seite. Schön, dass du den Weg hierher gefunden hast.
+                                Warum mach ich das ? - weil ich es mag Menschen durch erfahrungen die ich gemacht habe einen neuen Weg zu zeigen.
+                            </p>
+                            <p>
+Durch meine eigenen Lebenserfahrungen und zahlreiche Gespräche habe ich gelernt, wie wichtig es ist, einen geschützten Raum zu haben, in dem man einfach sein darf – ohne Bewertung und ohne Zeitdruck.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Werte / Säulen der Begleitung -->
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <h3>🤝 Auf Augenhöhe</h3>
+                            <p>Ich begegne dir mit Empathie, Respekt und echtem Interesse an deiner ganz persönlichen Geschichte.</p>
+                        </div>
+
+                        <div class="value-card">
+                            <h3>🌿 Innere Ruhe</h3>
+                            <p>Gemeinsam bringen wir Ordnung in chaotische Gedanken und finden praxistaugliche Schritte für deinen Alltag.</p>
+                        </div>
+
+                        <div class="value-card">
+                            <h3>🔒 Geschützter Raum</h3>
+                            <p>Alles, was du mir anvertraust, bleibt absolut vertraulich. Dein Wohlbefinden steht an erster Stelle.</p>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+    </div>
+</body>
+</html>
